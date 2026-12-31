@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-🥳 IEEE Transactions on Services Computing (TSC) accepted our paper!
+🥳 IEEE Transactions on Services Computing (**TSC**) accepted our paper!

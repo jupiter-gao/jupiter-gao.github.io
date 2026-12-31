@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-ヽ(•‿•)ノ [Our paper](https://arxiv.org/pdf/2612.42684) made it into NSDI 2027!
+ヽ(•‿•)ノ [Our paper](https://arxiv.org/pdf/2612.42684) made it into **NSDI 2027**!
