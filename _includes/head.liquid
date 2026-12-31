@@ -1,6 +1,10 @@
 <!-- Metadata, OpenGraph and Schema.org -->
 {% include metadata.liquid %}
 
+{% if page.url == '/' or page.url == '/publications/' or page.url == '/education/' %}
+  <script defer src="{{ '/assets/js/particle-flow.js' | relative_url | bust_file_cache }}"></script>
+{% endif %}
+
 <!-- Bootstrap & MDB -->
 <link rel="stylesheet" href="{{ '/assets/css/bootstrap.min.css' | relative_url | bust_file_cache }}">
 <link

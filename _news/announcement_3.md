@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-A paper was accepted by IEEE Transactions on Computers (TC).
+🎉 Our paper was accepted by IEEE Transactions on Computers (TC)!
