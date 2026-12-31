@@ -52,6 +52,14 @@ ninja.data = [
       {%- endif -%}
     {%- endif -%}
   {%- endfor -%}
+  {
+    id: "nav-education",
+    title: "Education",
+    section: "Navigation",
+    handler: () => {
+      window.location.href = "{{ '/' | relative_url }}#education";
+    },
+  },
   {%- if site.posts_in_search -%}
     {%- for post in site.posts -%}
       {

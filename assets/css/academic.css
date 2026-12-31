@@ -110,6 +110,15 @@ html[data-theme="dark"] {
 }
 .news td strong { color: var(--heading); font-weight: 600; }
 
+#education + .cv { margin-bottom: 1.5rem; }
+#education + .cv .card { border-radius: 14px; box-shadow: 0 3px 12px rgb(19 53 108 / 4%); }
+#education + .cv .list-group-item { padding: 1rem 0.4rem; }
+#education + .cv .date-column { flex: 0 0 9rem; max-width: 9rem; transform: none; }
+#education + .cv .badge { border-radius: 5px; box-shadow: none; padding: 0.32rem 0.45rem; }
+#education + .cv .date-column + div { flex: 1 1 18rem; max-width: 100%; }
+#education + .cv .title { color: var(--global-theme-color); }
+#education + .cv h6:last-child { margin-bottom: 0; }
+
 /* Publication list */
 #bibsearch {
   background: var(--global-card-bg-color);
@@ -143,6 +152,7 @@ html[data-theme="dark"] {
   margin-bottom: 0.32rem;
 }
 .publications .author, .publications .periodical { font-size: 0.94rem; line-height: 1.55; }
+.publications .author > :is(span, a, em) { display: inline-block; }
 .publications .periodical, .publications .periodical em { color: var(--global-text-color-light); }
 .publications ol.bibliography li .author > em { color: var(--heading); border: none; }
 .publications ol.bibliography li .abbr {

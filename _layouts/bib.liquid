@@ -80,8 +80,7 @@
         {% endif %}
         {%- if author_is_self -%}
           <em>
-            {{- author.first }}
-            {{ author_last_html -}}
+            {{- author.first }} {{ author_last_html -}}
           </em>
         {%- else -%}
           {%- if coauthor_url -%}
@@ -90,8 +89,7 @@
               {{ author_last_html -}}
             </a>
           {%- else -%}
-            {{- author.first }}
-            {{ author_last_html -}}
+            <span>{{ author.first }} {{ author_last_html }}</span>
           {% endif %}
         {%- endif -%}
       {% endfor %}
