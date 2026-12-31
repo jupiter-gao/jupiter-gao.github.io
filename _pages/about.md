@@ -14,7 +14,7 @@ profile:
   width: 30%
 
 selected_papers: true
-social: true
+social: false
 
 announcements:
   enabled: true
