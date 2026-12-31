@@ -28,10 +28,10 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_godfather/";
-            },},{id: "news-tc-2026", title: "A paper was accepted by IEEE Transactions on Computers (TC).", description: "", section: "News",},
-          {id: "news-nsdi-2027", title: "A paper was accepted to NSDI 2027.", description: "", section: "News", handler: () => {window.location.href="https://arxiv.org/pdf/2612.42684";}},
+            },},{id: "news-tc-2026", title: "🎉 Our paper was accepted by IEEE Transactions on Computers (TC)!", description: "", section: "News",},
+          {id: "news-nsdi-2027", title: "ヽ(•‿•)ノ Our paper made it into NSDI 2027!", description: "", section: "News", handler: () => {window.location.href="https://arxiv.org/pdf/2612.42684";}},
           {id: "news-a-paper-was-accepted-by-ieee-transactions-on-services-computing-tsc",
-          title: 'A paper was accepted by IEEE Transactions on Services Computing (TSC).',
+          title: '🥳 IEEE Transactions on Services Computing (TSC) accepted our paper!',
           description: "",
           section: "News",},{
         id: 'social-email',
