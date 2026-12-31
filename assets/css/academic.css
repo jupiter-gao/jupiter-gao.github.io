@@ -97,7 +97,8 @@ html[data-theme="dark"] {
   #navbar .nav-contacts a { width: 2.75rem; height: 2.75rem; }
 }
 
-/* The date cells carry the timeline; retain the table's row headers. */
+/* News, Education and Services share the same markers. */
+.news { --marker-y: 1.3rem; }
 .news table { border-collapse: separate; border-spacing: 0; }
 .news table tbody tr, .news table tbody tr:hover {
   border: 0;
@@ -114,42 +115,52 @@ html[data-theme="dark"] {
   color: var(--global-text-color-light);
   font: 500 0.81rem/1.5rem ui-monospace, "SFMono-Regular", Consolas, monospace;
 }
-.news th::before, .news th::after {
+:is(.news th, .profile-timeline dt)::before,
+:is(.news th, .profile-timeline dt)::after {
   content: "";
   position: absolute;
   left: 0.45rem;
   transform: translateX(-50%);
 }
-.news tr:not(:last-child) th::before {
-  top: 1.3rem;
+.news tr:not(:last-child) th::before,
+.profile-timeline dt:not(:last-of-type)::before {
+  top: var(--marker-y);
   height: 100%;
   width: 1px;
   background: var(--blue-line);
 }
-.news th::after {
-  top: calc(1.3rem - 4.5px);
+:is(.news th, .profile-timeline dt)::after {
+  top: calc(var(--marker-y) - 4.5px);
   width: 9px;
   height: 9px;
   border: 2px solid var(--blue-line);
   background: var(--global-bg-color);
   border-radius: 50%;
 }
-.news table.table tr:first-child th { color: var(--global-theme-color); }
-.news tr:first-child th::after {
+.news table.table tr:first-child th,
+.profile-timeline dt:first-child { color: var(--global-theme-color); }
+.news tr:first-child th::after,
+.profile-timeline dt:first-child::after {
   border-color: var(--global-theme-color);
   background: var(--global-theme-color);
   box-shadow: 0 0 0 4px var(--blue-wash);
 }
 .news td strong { color: var(--heading); font-weight: 600; }
 
-.education-list {
+.profile-timeline {
+  --marker-y: 1.25rem;
   display: grid;
-  grid-template-columns: max-content 1fr;
-  gap: 0.5rem 1.5rem;
+  grid-template-columns: max(7rem, 20%) 1fr;
+  line-height: 1.5rem;
   margin: 1rem 0 1.75rem;
 }
-.education-list dt { color: var(--heading); font-weight: 500; }
-.education-list dd { margin: 0; }
+.profile-timeline dt {
+  position: relative;
+  padding: 0.5rem 0 0.5rem 1.65rem;
+  color: var(--global-text-color-light);
+  font-weight: 500;
+}
+.profile-timeline dd { margin: 0; padding-block: 0.5rem; }
 
 /* Publication list */
 #bibsearch {
@@ -288,8 +299,7 @@ html[data-theme="dark"] {
 @media (max-width: 575.98px) {
   .news table.table tr { display: block; position: relative; padding: 0 0 0.75rem 1.55rem; }
   .news table.table :is(th, td) { display: block; position: static; padding: 0; }
-  .news tr:not(:last-child) th::before { top: 0.75rem; }
-  .news th::after { top: calc(0.75rem - 4.5px); }
+  .news { --marker-y: 0.75rem; }
   .publications ol.bibliography li { padding: 1rem; }
   .publications ol.bibliography li > .row { grid-template-columns: minmax(0, 1fr); gap: 0.8rem; }
   .publications .abbr figure { width: 5rem; order: -1; margin: 0 0.25rem 0 0; }
