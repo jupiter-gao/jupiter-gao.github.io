@@ -110,14 +110,14 @@ html[data-theme="dark"] {
 }
 .news td strong { color: var(--heading); font-weight: 600; }
 
-#education + .cv { margin-bottom: 1.5rem; }
-#education + .cv .card { border-radius: 14px; box-shadow: 0 3px 12px rgb(19 53 108 / 4%); }
-#education + .cv .list-group-item { padding: 1rem 0.4rem; }
-#education + .cv .date-column { flex: 0 0 9rem; max-width: 9rem; transform: none; }
-#education + .cv .badge { border-radius: 5px; box-shadow: none; padding: 0.32rem 0.45rem; }
-#education + .cv .date-column + div { flex: 1 1 18rem; max-width: 100%; }
-#education + .cv .title { color: var(--global-theme-color); }
-#education + .cv h6:last-child { margin-bottom: 0; }
+.education-list {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.5rem 1.5rem;
+  margin: 1rem 0 1.75rem;
+}
+.education-list dt { color: var(--heading); font-weight: 500; }
+.education-list dd { margin: 0; }
 
 /* Publication list */
 #bibsearch {

@@ -28,8 +28,6 @@
       <button
         class="navbar-toggler collapsed ml-auto"
         type="button"
-        data-toggle="collapse"
-        data-target="#navbarNav"
         aria-controls="navbarNav"
         aria-expanded="false"
         aria-label="Toggle navigation"
@@ -139,6 +137,21 @@
       </div>
     </div>
   </nav>
+  <script>
+    (() => {
+      const toggle = document.querySelector('#navbar .navbar-toggler');
+      const menu = document.getElementById('navbarNav');
+      function setOpen(open) {
+        toggle.setAttribute('aria-expanded', open);
+        toggle.classList.toggle('collapsed', !open);
+        menu.classList.toggle('show', open);
+      }
+      toggle.addEventListener('click', () => setOpen(!menu.classList.contains('show')));
+      menu.addEventListener('click', (event) => {
+        if (event.target.closest('a, #search-toggle')) setOpen(false);
+      });
+    })();
+  </script>
   {% if site.enable_progressbar %}
     <!-- Scrolling Progress Bar -->
     <progress id="progress" value="0">
