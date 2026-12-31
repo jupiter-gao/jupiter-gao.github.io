@@ -17,11 +17,11 @@ ninja.data = [{
             window.location.href = "/publications/";
           },
         },{id: "nav-education",
-          title: "education",
+          title: "Education",
           description: "",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/education/";
+            window.location.href = "/#education";
           },
         },{id: "books-the-godfather",
           title: 'The Godfather',
