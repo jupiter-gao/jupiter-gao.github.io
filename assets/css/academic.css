@@ -65,6 +65,38 @@ html[data-theme="dark"] {
 }
 #search-toggle i { font-size: 0.92rem; }
 
+.nav-contacts {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  margin-left: 0.55rem;
+  padding-left: 0.55rem;
+}
+.nav-contacts::before {
+  content: "";
+  height: 1.1rem;
+  border-left: 1px solid var(--global-divider-color);
+  margin-right: 0.5rem;
+}
+#navbar .nav-contacts a {
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  font-size: 1.18rem;
+  color: var(--global-text-color);
+  border-radius: 50%;
+}
+#navbar .nav-contacts .fa-envelope { font-size: 1rem; }
+#navbar .nav-contacts a:is(:hover, :focus-visible) {
+  background: var(--blue-wash);
+  color: var(--global-theme-color);
+}
+@media (max-width: 575.98px) {
+  .nav-contacts::before { display: none; }
+  #navbar .nav-contacts a { width: 2.75rem; height: 2.75rem; }
+}
+
 /* The date cells carry the timeline; retain the table's row headers. */
 .news table { border-collapse: separate; border-spacing: 0; }
 .news table tbody tr, .news table tbody tr:hover {

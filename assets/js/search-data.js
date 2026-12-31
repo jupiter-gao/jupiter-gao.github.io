@@ -41,13 +41,6 @@ ninja.data = [{
           window.open("mailto:%67%61%6F%79%68@%6E%75%64%74.%65%64%75.%63%6E", "_blank");
         },
       },{
-        id: 'social-cv',
-        title: 'CV',
-        section: 'Socials',
-        handler: () => {
-          window.open("/assets/pdf/cv.pdf", "_blank");
-        },
-      },{
         id: 'social-scholar',
         title: 'Google Scholar',
         section: 'Socials',
