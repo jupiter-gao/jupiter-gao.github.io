@@ -289,6 +289,14 @@ ul.task-list input[type="checkbox"] {
   }
 }
 
+@media (max-width: 575.98px) {
+  .profile.float-left {
+    float: none !important;
+    width: min(48vw, 190px);
+    margin-inline: auto;
+  }
+}
+
 @media (min-width: 576px) {
   .profile {
     width: 22%;
